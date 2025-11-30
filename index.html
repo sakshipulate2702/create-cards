@@ -3,6 +3,245 @@
 
 <head>
     <title>Create Cards</title>
+    <style>
+        body{
+            background-color: rgb(248, 243, 243);
+        }
+
+        .container{
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+
+        }
+
+        .item{
+            height: 400px;
+            width: 300px;
+            margin: 5px;
+            border:1px solid white;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        .item:hover{
+            border: 1px solid rgb(252, 245, 245);
+        }
+
+        .main-image {
+            border-radius:10px 10px 0px 0px;
+            margin-bottom: 5px;
+        }
+
+        .project-heading{
+            font-size: 23px;
+            font-weight: 600px;
+            font-family: cursive;
+        }
+
+        .sub-container {
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        .course-name{
+            background-color: rgb(142, 203, 242);
+            padding: 4px;
+            border-radius: 4px;
+        }
+
+        .project-discription {
+            font-size: 14px;
+            color:rgb(105, 105, 105);
+        }
+
+        .tech-stack{
+            display: flex;
+            margin: 2px;
+        }
+
+        .tech{
+            background-color:rgb(253, 199, 208);
+            padding: 4px 20px;
+            border-radius: 20px;
+            margin-right: 10px;
+            font-size: 12px;
+            border: 1px solid rgb(197, 197, 197);
+
+        }
+
+        .project-duration{
+         display: flex;
+         justify-content: space-between;
+         margin-top: 10px;
+        }
+
+        .project-duration-info{
+         font-size: 14px;
+        }
+
+       .user-profile-img {
+        border-radius: 50%;
+        margin-right: 5px;
+       } 
+
+       .project-duration-subinfo{
+        display: flex;
+        align-items: center;
+       }
+
+       .calender-img{
+        margin-right: 5px;
+       }
+
+       .hr-line {
+        margin: 10px 0px;
+        border:rgb(245, 239, 239) 0.2px solid;
+       }
+
+       .additional {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+       }
+
+       .additional-sub-info-1 {
+        display: flex;
+        align-items: center;
+        }
+
+        .additional-sub-info-2 {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color:rgb(75, 75, 241);
+
+        }
+        </style>
+        </head>
+
+        <body>
+            <div class="container">
+                <div class="item">
+                    <img src="./images/rtc homepage.jpg" width="300px" class="main-image"/>
+                <div class="sub-container">
+                    <b> <span class="project-heading">Road To Code</span></b>
+                </div>
+                <br>
+                <span class="course-name">Internship Cohort Program 6.0</span>
+                <p class="project-discription">
+                    This project serves as the foundation for an e-commerce website specializing in the scale of electronic
+                    in the scale of electronicgadgets. with a....
+                </p>
+                <div class="tech-stack"></div>
+                <span class="tech">React</span>
+                <span class="tech">Node.js</span>
+                <span class="tech">Express.js</span>
+                <div class="project-duration">
+                    <div class="project-duration-subinfo">
+                        <img src="./images/calendar-icon.svg" height="15px" class="calender-img"/>
+                        <span class="project-duration-subinfo">Apr 2024-Apr 2024</span>
+                    </div>
+                    <div class="project-duration-subinfo">
+                        <img src="./images/vaibhavi.webp" height="20px" class="user-profile-img" />
+                        <span class="project-duration-info">Viabhavi Hole</span>
+                    </div>
+                </div>
+                <hr class="hr-line">
+                <div class="additional">
+                <div class="additional-sub-info-1">
+                    <img src="./images/deafult-clap-logo.svg" height="20px" style="margin-right: 5px;"/>
+                    <span style="margin-right: 5px;">123</span>
+                    <img src="./images/comment-story.svg" height="25px" style="margin-right:5px;"/>
+                    <span style="margin-right: 10px;">4</span>
+                    <img src="./images/share-logo.svg" height="20" style="margin-right:5px;"/>
+                </div>
+                <div class="additional-sub-info-2">
+                    <span>See More → </span>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="item">
+                    <img src="./images/spaceship.jpg" width="300px" height="136" class="main-image"/>
+                <div class="sub-container">
+                    <b> <span class="project-heading">Spaceship</span></b>
+                </div>
+                <br>
+                <span class="course-name">Internship Cohort Program 6.0</span>
+                <p class="project-discription">
+                    Spaceship is mini Wikipedia for computer science students,Created by RoadToCode.
+                </p>
+                <div class="tech-stack"></div>
+                <span class="tech">HTML</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JAVASCRIPT</span>
+                <div class="project-duration">
+                    <div class="project-duration-subinfo">
+                        <img src="./images/calendar-icon.svg" height="15px" class="calender-img"/>
+                        <span class="project-duration-subinfo">Jan 2023-May 2025</span>
+                    </div>
+                    <div class="project-duration-subinfo">
+                        <img src="./images/suraj shende.webp" height="20px" class="user-profile-img" />
+                        <span class="project-duration-info">Suraj Shende</span>
+                    </div>
+                </div>
+                <hr class="hr-line">
+                <div class="additional">
+                <div class="additional-sub-info-1">
+                    <img src="./images/deafult-clap-logo.svg" height="20px" style="margin-right: 5px;"/>
+                    <span style="margin-right: 5px;">123</span>
+                    <img src="./images/comment-story.svg" height="25px" style="margin-right:5px;"/>
+                    <span style="margin-right: 10px;">4</span>
+                    <img src="./images/share-logo.svg" height="20"/>
+                </div>
+                <div class="additional-sub-info-2">
+                    <span>See More → </span>
+                </div>
+            </div>
+           </div>
+                <div class="item">
+                    <img src="./images/infotec-card.jpg" width="300px" class="main-image"/>
+                <div class="sub-container">
+                    <b> <span class="project-heading">Infotec Card</span></b>
+                </div>
+                <br>
+                <span class="course-name">Internship Cohort Program 6.0</span>
+                <p class="project-discription">
+                    Spaceship is mini Wikipedia for computer science students,Created by RoadToCode.
+                </p>
+                <div class="tech-stack"></div>
+                <span class="tech">HTML</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JAVASCRIPT</span>
+                <div class="project-duration">
+                    <div class="project-duration-subinfo">
+                        <img src="./images/calendar-icon.svg" height="15px" class="calender-img"/>
+                        <span class="project-duration-subinfo">Feb 2023-June 2025</span>
+                    </div>
+                    <div class="project-duration-subinfo">
+                        <img src="./images/vaishnavi.webp" height="20px" class="user-profile-img" />
+                        <span class="project-duration-info">Vishnavi Hole</span>
+                    </div>
+                </div>
+                <hr class="hr-line">
+                <div class="additional">
+                <div class="additional-sub-info-1">
+                    <img src="./images/deafult-clap-logo.svg" height="20px" style="margin-right: 5px;"/>
+                    <span style="margin-right: 5px;">123</span>
+                    <img src="./images/comment-story.svg" height="25px" style="margin-right:5px;"/>
+                    <span style="margin-right: 10px;">4</span>
+                    <img src="./images/share-logo.svg" height="20"/>
+                </div>
+                <div class="additional-sub-info-2">
+                    <span>See More → </span>
+         </div>
+                </div>
+                </div>
+
+            </div>
+        </body>
+    </style>
 </head>
 <body>
     
